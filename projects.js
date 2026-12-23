@@ -1,6 +1,6 @@
 const SITE = {
   title: "Tom Hewett's Portfolio",
-  intro: "Hi, I'm Tom Hewett, a games programmer and designer. Here are some of the projects I've worked on over the years",
+  intro: "Hi, I'm Tom Hewett, a games programmer and designer. Here are some of the projects I've worked on",
   email: "Tom.hewett@live.co.uk",
   introLinks: [
     ["Video Portfolio", "https://youtube.com/playlist?list=PL9mNf6hLVQKfNHgZySdY8f2ha9qot0CJz"],
